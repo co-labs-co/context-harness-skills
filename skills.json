@@ -8,6 +8,14 @@
       "author": "cmtzco",
       "tags": [],
       "path": "skill/skill-creator"
+    },
+    {
+      "name": "metrickit-diagnostics",
+      "description": "Native crash reporting, hang diagnostics, and performance metrics using Apple's MetricKit framework without third-party dependencies. Use this skill when implementing MXMetricManagerSubscriber,...",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/metrickit-diagnostics"
     }
   ]
 }
