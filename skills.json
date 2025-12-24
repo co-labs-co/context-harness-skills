@@ -8,6 +8,14 @@
       "author": "cmtzco",
       "tags": [],
       "path": "skill/skill-creator"
+    },
+    {
+      "name": "trust-certificate-authentication",
+      "description": "Secure device-to-device trust relationships using cryptographic certificates on iOS. Use this skill when establishing trusted P2P connections, implementing device authentication without servers,...",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/trust-certificate-authentication"
     }
   ]
 }
