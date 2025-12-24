@@ -8,6 +8,14 @@
       "author": "cmtzco",
       "tags": [],
       "path": "skill/skill-creator"
+    },
+    {
+      "name": "combine-video-frame-distribution",
+      "description": "Thread-safe distribution of video frames (CVPixelBuffer) to multiple subscribers using Apple's Combine framework. Use this skill for real-time video streaming to multiple consumers,...",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/combine-video-frame-distribution"
     }
   ]
 }
