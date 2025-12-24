@@ -104,6 +104,14 @@
       "author": "cmtzco",
       "tags": [],
       "path": "skill/ios-coredata-pattern"
+    },
+    {
+      "name": "ios-speech-recognition",
+      "description": "iOS Speech Framework integration for voice-to-text transcription. When to use: when implementing speech recognition, building dictation features, adding voice commands, converting audio to text,...",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/ios-speech-recognition"
     }
   ]
 }
