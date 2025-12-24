@@ -80,6 +80,14 @@
       "author": "cmtzco",
       "tags": [],
       "path": "skill/ios26-liquid-glass-design"
+    },
+    {
+      "name": "swiftui-mvvm-pattern",
+      "description": "iOS SwiftUI MVVM architectural pattern implementation guide. When to use: when creating new views, implementing data binding between UI and business logic, adding screens to SwiftUI apps, or...",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/swiftui-mvvm-pattern"
     }
   ]
 }
