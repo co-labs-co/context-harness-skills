@@ -1,3 +1,11 @@
+# [1.2.0](https://github.com/co-labs-co/context-harness-skills/compare/v1.1.0...v1.2.0) (2025-12-24)
+
+
+### Features
+
+* add auto-update-skills-json.yml workflow ([0520890](https://github.com/co-labs-co/context-harness-skills/commit/052089020d039dbc4490a554898b3229d9d310cb))
+* add skill-release.yml workflow (skills.json update + semantic release) ([72df34c](https://github.com/co-labs-co/context-harness-skills/commit/72df34cd34b1c68302f9edb57d265155219496a3))
+
 # [1.1.0](https://github.com/co-labs-co/context-harness-skills/compare/v1.0.0...v1.1.0) (2025-12-24)
 
 
