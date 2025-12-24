@@ -96,6 +96,14 @@
       "author": "cmtzco",
       "tags": [],
       "path": "skill/swiftui-mvvm-pattern"
+    },
+    {
+      "name": "ios-coredata-pattern",
+      "description": "iOS Core Data persistence and data modeling guide. When to use: when implementing data storage in iOS apps, creating new Core Data entities, setting up persistent storage, working with SQLite...",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/ios-coredata-pattern"
     }
   ]
 }
