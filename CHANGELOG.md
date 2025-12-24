@@ -1,3 +1,10 @@
+# [1.1.0](https://github.com/co-labs-co/context-harness-skills/compare/v1.0.0...v1.1.0) (2025-12-24)
+
+
+### Features
+
+* **skill:** add ios-permissions-handling ([146023b](https://github.com/co-labs-co/context-harness-skills/commit/146023bdd01649ec538457546e8af93c9c083b9c))
+
 # 1.0.0 (2025-12-24)
 
 
