@@ -1,0 +1,60 @@
+name: Auto-update skills.json on Skill Merges
+
+on:
+  pull_request:
+    types: [closed]
+    paths:
+      - 'skills.json'
+    branches: [main]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update-skills:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Extract merged skills from PR
+        id: extract-skills
+        run: |
+          # Get list of skill directories added in this PR
+          SKILLS=$(jq -r '.pull_request.body' | grep -oP "### Files Added" | head -1 | grep -oP "skill/" || echo "")
+          
+          if [ -z "$SKILLS" ]; then
+            echo "No skill directories found in PR body"
+            exit 0
+          fi
+          
+          # Parse skills (remove 'skill/' prefix and spaces)
+          SKILL_NAMES=$(echo "$SKILLS" | sed 's/skill\///g' | tr ',' '\n')
+          
+          # Build skills_updated array
+          UPDATED="\\\"skills_updated\\\": ["
+          FIRST=true
+          for NAME in $SKILL_NAMES; do
+            if [ "$FIRST" = false ]; then
+              UPDATED="$UPDATED,\\\"$NAME\\\""
+            else
+              UPDATED="$UPDATED, \\\"$NAME\\\""
+            fi
+            FIRST=false
+          done
+          UPDATED="$UPDATED]"
+          
+          echo "Updating skills.json with: $SKILL_NAMES"
+          
+          # Update skills.json
+          cat > skills.json << EOF
+          {
+            "skills_updated": $UPDATED
+          }
+          EOF
+      
+      - name: Commit and push update
+        run: |
+          git config user.email "ci[bot]@context-harness.local"
+          git config user.name "ContextHarness CI Bot"
+          git add skills.json
+          git commit -m "[ci skip] Auto-update skills.json after merging ${{ github.event.pull_request.number }}"
+          git push origin main
