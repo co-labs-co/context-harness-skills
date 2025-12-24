@@ -1,0 +1,17 @@
+# 1.0.0 (2025-12-24)
+
+
+### Features
+
+* **ci:** add semantic-release with GitHub Actions ([e192f7c](https://github.com/co-labs-co/context-harness-skills/commit/e192f7c46e26999c6452df2e889ee4f609937283))
+* initialize skills repository with registry structure ([a708f9a](https://github.com/co-labs-co/context-harness-skills/commit/a708f9a69244eff995bc7a7b68a75b03ced49eed))
+* **skill:** add combine-video-frame-distribution ([#14](https://github.com/co-labs-co/context-harness-skills/issues/14)) ([1a2f1bd](https://github.com/co-labs-co/context-harness-skills/commit/1a2f1bd13edf3701248c201573b7a4df88f65452))
+* **skill:** add flyingfox-mjpeg-server ([#16](https://github.com/co-labs-co/context-harness-skills/issues/16)) ([50aa1a7](https://github.com/co-labs-co/context-harness-skills/commit/50aa1a7ec5e1f93de92596dca645be4286aa8b82))
+* **skill:** add ios-cicd-testflight ([#15](https://github.com/co-labs-co/context-harness-skills/issues/15)) ([521f72e](https://github.com/co-labs-co/context-harness-skills/commit/521f72eca1163347c222d0299783971ef3eaec9e))
+* **skill:** add ios26-liquid-glass-design ([#18](https://github.com/co-labs-co/context-harness-skills/issues/18)) ([ba60152](https://github.com/co-labs-co/context-harness-skills/commit/ba60152fe3e520b4c668b2e268de9e39d4623813))
+* **skill:** add metrickit-diagnostics ([#17](https://github.com/co-labs-co/context-harness-skills/issues/17)) ([5da670c](https://github.com/co-labs-co/context-harness-skills/commit/5da670c4d25686a240363206d76a3bffbe769aa2))
+* **skill:** add multipeerconnectivity-p2p-streaming ([#11](https://github.com/co-labs-co/context-harness-skills/issues/11)) ([f530271](https://github.com/co-labs-co/context-harness-skills/commit/f5302719f356ed56d7b5a623d9eccff3b44c2766))
+* **skill:** add skill-creator ([#1](https://github.com/co-labs-co/context-harness-skills/issues/1)) ([2b68f82](https://github.com/co-labs-co/context-harness-skills/commit/2b68f8280d92b9a88a135f21ba9bd14b7850fd6d))
+* **skill:** add swiftui-avfoundation-camera-bridge ([#13](https://github.com/co-labs-co/context-harness-skills/issues/13)) ([589159f](https://github.com/co-labs-co/context-harness-skills/commit/589159f3a21c64c74992d7ced2ac08e4b9cf5eff))
+* **skill:** add trust-certificate-authentication ([#12](https://github.com/co-labs-co/context-harness-skills/issues/12)) ([22d268b](https://github.com/co-labs-co/context-harness-skills/commit/22d268b5d3e76a470ee8cb0f365908db1cd161b5))
+* **skill:** add videotoolbox-h264-encoding ([#2](https://github.com/co-labs-co/context-harness-skills/issues/2)) ([db90e05](https://github.com/co-labs-co/context-harness-skills/commit/db90e05111864b9f36cf92275bc7d3043af99776))
