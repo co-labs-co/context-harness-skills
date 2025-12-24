@@ -4,7 +4,7 @@ on:
   pull_request:
     types: [closed]
     paths:
-      - 'skills.json'
+      - 'skill/**'
     branches: [main]
 
 permissions:
@@ -18,6 +18,12 @@ jobs:
       - name: Extract merged skills from PR
         id: extract-skills
         run: |
+          # Check if skill-release workflow is running (prevent race condition)
+          if gh run list 2>/dev/null | grep -q "workflow.*skill-release"; then
+            echo "Skipping update - skill-release workflow already running"
+            exit 0
+          fi
+          
           # Get list of skill directories added in this PR
           SKILLS=$(jq -r '.pull_request.body' | grep -oP "### Files Added" | head -1 | grep -oP "skill/" || echo "")
           
@@ -30,13 +36,13 @@ jobs:
           SKILL_NAMES=$(echo "$SKILLS" | sed 's/skill\///g' | tr ',' '\n')
           
           # Build skills_updated array
-          UPDATED="\\\"skills_updated\\\": ["
+          UPDATED='"skills_updated": ['
           FIRST=true
           for NAME in $SKILL_NAMES; do
             if [ "$FIRST" = false ]; then
-              UPDATED="$UPDATED,\\\"$NAME\\\""
+              UPDATED="$UPDATED, \"$NAME\""
             else
-              UPDATED="$UPDATED, \\\"$NAME\\\""
+              UPDATED="$UPDATED, \"$NAME\""
             fi
             FIRST=false
           done
