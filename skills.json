@@ -32,6 +32,14 @@
       "author": "cmtzco",
       "tags": [],
       "path": "skill/trust-certificate-authentication"
+    },
+    {
+      "name": "swiftui-avfoundation-camera-bridge",
+      "description": "Integrating AVCaptureVideoPreviewLayer into SwiftUI using UIViewRepresentable. Use this skill when building camera preview interfaces in SwiftUI, implementing real-time video capture views, adding...",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/swiftui-avfoundation-camera-bridge"
     }
   ]
 }
