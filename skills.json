@@ -48,6 +48,14 @@
       "author": "cmtzco",
       "tags": [],
       "path": "skill/combine-video-frame-distribution"
+    },
+    {
+      "name": "ios-cicd-testflight",
+      "description": "Automate iOS builds, versioning, and TestFlight deployment using GitHub Actions with semantic-release. Use this skill when setting up automated TestFlight deployments, implementing semantic...",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/ios-cicd-testflight"
     }
   ]
 }
