@@ -1,0 +1,96 @@
+name: PR Validation
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  validate:
+    name: Validate Skill Structure
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check SKILL.md files have frontmatter
+        run: |
+          echo "Validating skill files..."
+          errors=0
+          
+          for skill_dir in skill/*/; do
+            if [ -d "$skill_dir" ] && [ "$skill_dir" != "skill/.gitkeep/" ]; then
+              skill_file="$skill_dir/SKILL.md"
+              if [ -f "$skill_file" ]; then
+                # Check for YAML frontmatter (starts with ---)
+                if ! head -1 "$skill_file" | grep -q "^---"; then
+                  echo "❌ Missing YAML frontmatter: $skill_file"
+                  errors=$((errors + 1))
+                else
+                  # Check for required fields
+                  if ! grep -q "^name:" "$skill_file"; then
+                    echo "❌ Missing 'name' field: $skill_file"
+                    errors=$((errors + 1))
+                  fi
+                  if ! grep -q "^description:" "$skill_file"; then
+                    echo "❌ Missing 'description' field: $skill_file"
+                    errors=$((errors + 1))
+                  fi
+                fi
+                echo "✅ Valid: $skill_file"
+              else
+                echo "❌ Missing SKILL.md: $skill_dir"
+                errors=$((errors + 1))
+              fi
+            fi
+          done
+          
+          if [ $errors -gt 0 ]; then
+            echo ""
+            echo "Found $errors validation error(s)"
+            exit 1
+          fi
+          
+          echo ""
+          echo "All skill files validated successfully!"
+
+      - name: Update skills.json
+        run: |
+          echo "Generating skills.json..."
+          echo "{" > skills.json.new
+          echo '  "version": "auto",' >> skills.json.new
+          echo '  "skills": [' >> skills.json.new
+          
+          first=true
+          for skill_dir in skill/*/; do
+            if [ -d "$skill_dir" ] && [ "$skill_dir" != "skill/.gitkeep/" ]; then
+              skill_file="$skill_dir/SKILL.md"
+              if [ -f "$skill_file" ]; then
+                skill_name=$(basename "$skill_dir")
+                
+                # Extract name and description from frontmatter
+                name=$(sed -n '/^---$/,/^---$/p' "$skill_file" | grep "^name:" | sed 's/^name: *//')
+                description=$(sed -n '/^---$/,/^---$/p' "$skill_file" | grep "^description:" | sed 's/^description: *//')
+                
+                if [ "$first" = true ]; then
+                  first=false
+                else
+                  echo "," >> skills.json.new
+                fi
+                
+                # Use jq to properly escape JSON
+                jq -n \
+                  --arg id "$skill_name" \
+                  --arg name "$name" \
+                  --arg desc "$description" \
+                  '{id: $id, name: $name, description: $desc}' | sed 's/^/    /' | tr -d '\n' >> skills.json.new
+              fi
+            fi
+          done
+          
+          echo "" >> skills.json.new
+          echo "  ]" >> skills.json.new
+          echo "}" >> skills.json.new
+          
+          mv skills.json.new skills.json
+          cat skills.json

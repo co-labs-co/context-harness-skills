@@ -1,0 +1,19 @@
+{
+  "name": "context-harness-skills",
+  "version": "0.0.0-semantically-released",
+  "description": "Central skills repository for ContextHarness - curated agent skills and workflows",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/co-labs-co/context-harness-skills.git"
+  },
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "release": "semantic-release"
+  },
+  "devDependencies": {
+    "semantic-release": "^24.2.0",
+    "@semantic-release/changelog": "^6.0.3",
+    "@semantic-release/git": "^10.0.1"
+  }
+}
