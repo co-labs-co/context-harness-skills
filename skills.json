@@ -8,6 +8,14 @@
       "author": "cmtzco",
       "tags": [],
       "path": "skill/skill-creator"
+    },
+    {
+      "name": "multipeerconnectivity-p2p-streaming",
+      "description": "Peer-to-peer video streaming using Apple's MultipeerConnectivity framework. Use this skill when building local mesh networking apps, video streaming between devices (baby monitors, security...",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/multipeerconnectivity-p2p-streaming"
     }
   ]
 }
