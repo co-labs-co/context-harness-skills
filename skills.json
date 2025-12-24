@@ -56,6 +56,14 @@
       "author": "cmtzco",
       "tags": [],
       "path": "skill/ios-cicd-testflight"
+    },
+    {
+      "name": "flyingfox-mjpeg-server",
+      "description": "HTTP server in Swift using FlyingFox to stream MJPEG video to web browsers including Tesla's limited browser. Use this skill when building actor-based HTTP servers, implementing JavaScript polling...",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/flyingfox-mjpeg-server"
     }
   ]
 }
