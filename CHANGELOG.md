@@ -1,3 +1,10 @@
+# [1.6.0](https://github.com/co-labs-co/context-harness-skills/compare/v1.5.0...v1.6.0) (2025-12-25)
+
+
+### Features
+
+* **skill:** add ios-vision-ocr ([af446e2](https://github.com/co-labs-co/context-harness-skills/commit/af446e2697cb462413a1a1943e5bf08414b60c09))
+
 # [1.5.0](https://github.com/co-labs-co/context-harness-skills/compare/v1.4.0...v1.5.0) (2025-12-25)
 
 
