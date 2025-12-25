@@ -1,3 +1,10 @@
+# [1.5.0](https://github.com/co-labs-co/context-harness-skills/compare/v1.4.0...v1.5.0) (2025-12-25)
+
+
+### Features
+
+* **skill:** add ios-speech-recognition ([341375f](https://github.com/co-labs-co/context-harness-skills/commit/341375f3541fa87868a5db7de7b554a6a29b196d))
+
 # [1.4.0](https://github.com/co-labs-co/context-harness-skills/compare/v1.3.0...v1.4.0) (2025-12-25)
 
 
