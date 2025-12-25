@@ -1,3 +1,10 @@
+# [1.3.0](https://github.com/co-labs-co/context-harness-skills/compare/v1.2.0...v1.3.0) (2025-12-25)
+
+
+### Features
+
+* **skill:** add swiftui-mvvm-pattern ([995c996](https://github.com/co-labs-co/context-harness-skills/commit/995c996b7c0f17d1cebd1eb671fb3b884b620668))
+
 # [1.2.0](https://github.com/co-labs-co/context-harness-skills/compare/v1.1.0...v1.2.0) (2025-12-24)
 
 
