@@ -1,3 +1,10 @@
+## [1.6.2](https://github.com/co-labs-co/context-harness-skills/compare/v1.6.1...v1.6.2) (2025-12-25)
+
+
+### Bug Fixes
+
+* repair failing GitHub Actions workflows ([fced3f2](https://github.com/co-labs-co/context-harness-skills/commit/fced3f2c9265693396590e1f7c7a986b8e21d994))
+
 ## [1.6.1](https://github.com/co-labs-co/context-harness-skills/compare/v1.6.0...v1.6.1) (2025-12-25)
 
 
