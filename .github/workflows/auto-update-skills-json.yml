@@ -1,4 +1,4 @@
-name: Auto-update skills.json on Skill Merges
+name: Validate skills.json
 
 on:
   pull_request:
@@ -8,53 +8,29 @@ on:
     branches: [main]
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 jobs:
-  update-skills:
+  validate-skills:
+    name: Validate skills.json Format
     runs-on: ubuntu-latest
     steps:
-      - name: Extract merged skills from PR
-        id: extract-skills
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate JSON syntax
         run: |
-          # Get list of skill directories added in this PR
-          SKILLS=$(jq -r '.pull_request.body' | grep -oP "### Files Added" | head -1 | grep -oP "skill/" || echo "")
-          
-          if [ -z "$SKILLS" ]; then
-            echo "No skill directories found in PR body"
-            exit 0
+          jq empty skills.json
+
+      - name: Check required fields
+        run: |
+          # Check that skills.json has required structure
+          SCHEMA_VERSION=$(jq -r '.schema_version' skills.json)
+          SKILL_COUNT=$(jq '.skills | length' skills.json)
+
+          if [ "$SCHEMA_VERSION" != "1.0" ]; then
+            echo "Error: Unexpected schema_version: $SCHEMA_VERSION"
+            exit 1
           fi
-          
-          # Parse skills (remove 'skill/' prefix and spaces)
-          SKILL_NAMES=$(echo "$SKILLS" | sed 's/skill\///g' | tr ',' '\n')
-          
-          # Build skills_updated array
-          UPDATED="\\\"skills_updated\\\": ["
-          FIRST=true
-          for NAME in $SKILL_NAMES; do
-            if [ "$FIRST" = false ]; then
-              UPDATED="$UPDATED,\\\"$NAME\\\""
-            else
-              UPDATED="$UPDATED, \\\"$NAME\\\""
-            fi
-            FIRST=false
-          done
-          UPDATED="$UPDATED]"
-          
-          echo "Updating skills.json with: $SKILL_NAMES"
-          
-          # Update skills.json
-          cat > skills.json << EOF
-          {
-            "skills_updated": $UPDATED
-          }
-          EOF
-      
-      - name: Commit and push update
-        run: |
-          git config user.email "ci[bot]@context-harness.local"
-          git config user.name "ContextHarness CI Bot"
-          git add skills.json
-          git commit -m "[ci skip] Auto-update skills.json after merging ${{ github.event.pull_request.number }}"
-          git push origin main
+
+          echo "✓ skills.json is valid (schema: $SCHEMA_VERSION, skills: $SKILL_COUNT)"
