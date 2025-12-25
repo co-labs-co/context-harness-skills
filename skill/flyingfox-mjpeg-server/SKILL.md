@@ -1,5 +1,7 @@
 ---
 name: flyingfox-mjpeg-server
+version: 0.1.0
+author: cmtzco
 description: HTTP server in Swift using FlyingFox to stream MJPEG video to web browsers including Tesla's limited browser. Use this skill when building actor-based HTTP servers, implementing JavaScript polling for browser compatibility, adding HTTP Basic Auth for PIN protection, or streaming live video with proper cache headers.
 ---
 

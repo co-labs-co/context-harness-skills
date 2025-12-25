@@ -1,5 +1,7 @@
 ---
 name: combine-video-frame-distribution
+version: 0.1.0
+author: cmtzco
 description: Thread-safe distribution of video frames (CVPixelBuffer) to multiple subscribers using Apple's Combine framework. Use this skill for real-time video streaming to multiple consumers, multi-subscriber broadcasting, cross-thread frame delivery, or replacing timer-based polling with push-based delivery.
 ---
 

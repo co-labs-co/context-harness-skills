@@ -1,5 +1,7 @@
 ---
 name: videotoolbox-h264-encoding
+version: 0.1.0
+author: cmtzco
 description: Hardware-accelerated H.264 video encoding using Apple's VideoToolbox framework for iOS/macOS. Use this skill when building real-time video streaming apps, implementing WebRTC solutions, creating live broadcasting with low-latency requirements, or encoding camera frames for network transmission.
 ---
 

@@ -1,5 +1,7 @@
 ---
 name: trust-certificate-authentication
+version: 0.1.0
+author: cmtzco
 description: Secure device-to-device trust relationships using cryptographic certificates on iOS. Use this skill when establishing trusted P2P connections, implementing device authentication without servers, building QR code pairing flows, or creating persistent trust relationships stored in Keychain.
 ---
 

@@ -1,5 +1,7 @@
 ---
 name: ios-vision-ocr
+version: 0.1.0
+author: cmtzco
 description: iOS Vision Framework OCR for text recognition from images. When to use: when extracting text from images, implementing document scanning, building photo analysis features, working with VNRecognizeTextRequest, or processing captured photos. What problems it solves: provides accurate on-device text recognition, supports multiple languages, handles image preprocessing, and processes images efficiently.
 ---
 

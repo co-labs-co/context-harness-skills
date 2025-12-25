@@ -20,7 +20,6 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
-          persist-credentials: false
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -28,8 +27,28 @@ jobs:
           node-version: '20'
           cache: 'npm'
 
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
       - name: Install dependencies
         run: npm ci
+
+      - name: Generate skills.json
+        run: |
+          echo "Updating skills.json..."
+          python3 scripts/generate_skills_json.py
+
+      - name: Commit skills.json
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add skills.json
+          git diff --staged --quiet || git commit -m "chore: update skills.json [skip ci]"
+
+      - name: Push changes
+        run: git push
 
       - name: Run semantic-release
         env:

@@ -2,112 +2,48 @@
   "schema_version": "1.0",
   "skills": [
     {
-      "name": "skill-creator",
-      "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's capabilities with specialized knowledge,...",
-      "version": "0.1.0",
-      "author": "cmtzco",
-      "tags": [],
-      "path": "skill/skill-creator"
-    },
-    {
-      "name": "videotoolbox-h264-encoding",
-      "description": "Hardware-accelerated H.264 video encoding using Apple's VideoToolbox framework for iOS/macOS. Use this skill when building real-time video streaming apps, implementing WebRTC solutions, creating...",
-      "version": "0.1.0",
-      "author": "cmtzco",
-      "tags": [],
-      "path": "skill/videotoolbox-h264-encoding"
-    },
-    {
-      "name": "multipeerconnectivity-p2p-streaming",
-      "description": "Peer-to-peer video streaming using Apple's MultipeerConnectivity framework. Use this skill when building local mesh networking apps, video streaming between devices (baby monitors, security...",
-      "version": "0.1.0",
-      "author": "cmtzco",
-      "tags": [],
-      "path": "skill/multipeerconnectivity-p2p-streaming"
-    },
-    {
-      "name": "trust-certificate-authentication",
-      "description": "Secure device-to-device trust relationships using cryptographic certificates on iOS. Use this skill when establishing trusted P2P connections, implementing device authentication without servers,...",
-      "version": "0.1.0",
-      "author": "cmtzco",
-      "tags": [],
-      "path": "skill/trust-certificate-authentication"
-    },
-    {
-      "name": "swiftui-avfoundation-camera-bridge",
-      "description": "Integrating AVCaptureVideoPreviewLayer into SwiftUI using UIViewRepresentable. Use this skill when building camera preview interfaces in SwiftUI, implementing real-time video capture views, adding...",
-      "version": "0.1.0",
-      "author": "cmtzco",
-      "tags": [],
-      "path": "skill/swiftui-avfoundation-camera-bridge"
-    },
-    {
       "name": "combine-video-frame-distribution",
-      "description": "Thread-safe distribution of video frames (CVPixelBuffer) to multiple subscribers using Apple's Combine framework. Use this skill for real-time video streaming to multiple consumers,...",
+      "description": "Thread-safe distribution of video frames (CVPixelBuffer) to multiple subscribers using Apple's Combine framework. Use this skill for real-time video streaming to multiple consumers, multi-subscriber broadcasting, cross-thread frame delivery, or replacing timer-based polling with push-based delivery.",
       "version": "0.1.0",
       "author": "cmtzco",
       "tags": [],
       "path": "skill/combine-video-frame-distribution"
     },
     {
-      "name": "ios-cicd-testflight",
-      "description": "Automate iOS builds, versioning, and TestFlight deployment using GitHub Actions with semantic-release. Use this skill when setting up automated TestFlight deployments, implementing semantic...",
-      "version": "0.1.0",
-      "author": "cmtzco",
-      "tags": [],
-      "path": "skill/ios-cicd-testflight"
-    },
-    {
       "name": "flyingfox-mjpeg-server",
-      "description": "HTTP server in Swift using FlyingFox to stream MJPEG video to web browsers including Tesla's limited browser. Use this skill when building actor-based HTTP servers, implementing JavaScript polling...",
+      "description": "HTTP server in Swift using FlyingFox to stream MJPEG video to web browsers including Tesla's limited browser. Use this skill when building actor-based HTTP servers, implementing JavaScript polling for browser compatibility, adding HTTP Basic Auth for PIN protection, or streaming live video with proper cache headers.",
       "version": "0.1.0",
       "author": "cmtzco",
       "tags": [],
       "path": "skill/flyingfox-mjpeg-server"
     },
     {
-      "name": "metrickit-diagnostics",
-      "description": "Native crash reporting, hang diagnostics, and performance metrics using Apple's MetricKit framework without third-party dependencies. Use this skill when implementing MXMetricManagerSubscriber,...",
+      "name": "ios-cicd-testflight",
+      "description": "Automate iOS builds, versioning, and TestFlight deployment using GitHub Actions with semantic-release. Use this skill when setting up automated TestFlight deployments, implementing semantic versioning with conventional commits, configuring Apple code signing in CI/CD, or automating changelog generation.",
       "version": "0.1.0",
       "author": "cmtzco",
       "tags": [],
-      "path": "skill/metrickit-diagnostics"
-    },
-    {
-      "name": "ios26-liquid-glass-design",
-      "description": "Apple's Liquid Glass design system for iOS 26+ with backward-compatible fallbacks for iOS 17-25. Use this skill when implementing glass effects, translucent buttons, adaptive glass styling, or...",
-      "version": "0.1.0",
-      "author": "cmtzco",
-      "tags": [],
-      "path": "skill/ios26-liquid-glass-design"
-    },
-    {
-      "name": "ios-permissions-handling",
-      "description": "iOS app permissions request and management guide. When to use: when adding camera access, microphone usage, speech recognition, photo library access, or any iOS system resource requiring user...",
-      "version": "0.1.0",
-      "author": "cmtzco",
-      "tags": [],
-      "path": "skill/ios-permissions-handling"
-    },
-    {
-      "name": "swiftui-mvvm-pattern",
-      "description": "iOS SwiftUI MVVM architectural pattern implementation guide. When to use: when creating new views, implementing data binding between UI and business logic, adding screens to SwiftUI apps, or...",
-      "version": "0.1.0",
-      "author": "cmtzco",
-      "tags": [],
-      "path": "skill/swiftui-mvvm-pattern"
+      "path": "skill/ios-cicd-testflight"
     },
     {
       "name": "ios-coredata-pattern",
-      "description": "iOS Core Data persistence and data modeling guide. When to use: when implementing data storage in iOS apps, creating new Core Data entities, setting up persistent storage, working with SQLite...",
+      "description": "iOS Core Data persistence and data modeling guide. When to use: when implementing data storage in iOS apps, creating new Core Data entities, setting up persistent storage, working with SQLite databases, or managing data relationships. What problems it solves: provides robust data persistence with automatic schema migrations, manages complex object relationships, enables efficient querying and filtering, and handles background threading for data operations.",
       "version": "0.1.0",
       "author": "cmtzco",
       "tags": [],
       "path": "skill/ios-coredata-pattern"
     },
     {
+      "name": "ios-permissions-handling",
+      "description": "iOS app permissions request and management guide. When to use: when adding camera access, microphone usage, speech recognition, photo library access, or any iOS system resource requiring user authorization. What problems it solves: prevents app crashes due to missing permissions, ensures App Store approval by including proper usage descriptions, handles permission request flows properly, and manages permission denial states gracefully.",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/ios-permissions-handling"
+    },
+    {
       "name": "ios-speech-recognition",
-      "description": "iOS Speech Framework integration for voice-to-text transcription. When to use: when implementing speech recognition, building dictation features, adding voice commands, converting audio to text,...",
+      "description": "iOS Speech Framework integration for voice-to-text transcription. When to use: when implementing speech recognition, building dictation features, adding voice commands, converting audio to text, or working with SFSpeechRecognizer. What problems it solves: provides on-device speech recognition with high accuracy, handles real-time audio transcription, manages microphone permissions, and processes speech results efficiently.",
       "version": "0.1.0",
       "author": "cmtzco",
       "tags": [],
@@ -115,11 +51,75 @@
     },
     {
       "name": "ios-vision-ocr",
-      "description": "iOS Vision Framework OCR for text recognition from images. When to use: when extracting text from images, implementing document scanning, building photo analysis features, working with...",
+      "description": "iOS Vision Framework OCR for text recognition from images. When to use: when extracting text from images, implementing document scanning, building photo analysis features, working with VNRecognizeTextRequest, or processing captured photos. What problems it solves: provides accurate on-device text recognition, supports multiple languages, handles image preprocessing, and processes images efficiently.",
       "version": "0.1.0",
       "author": "cmtzco",
       "tags": [],
       "path": "skill/ios-vision-ocr"
+    },
+    {
+      "name": "ios26-liquid-glass-design",
+      "description": "Apple's Liquid Glass design system for iOS 26+ with backward-compatible fallbacks for iOS 17-25. Use this skill when implementing glass effects, translucent buttons, adaptive glass styling, or building UIs that gracefully degrade across iOS versions.",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/ios26-liquid-glass-design"
+    },
+    {
+      "name": "metrickit-diagnostics",
+      "description": "Native crash reporting, hang diagnostics, and performance metrics using Apple's MetricKit framework without third-party dependencies. Use this skill when implementing MXMetricManagerSubscriber, creating custom signpost categories, integrating OSLog with MetricKit, or processing diagnostic and metric payloads.",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/metrickit-diagnostics"
+    },
+    {
+      "name": "multipeerconnectivity-p2p-streaming",
+      "description": "Peer-to-peer video streaming using Apple's MultipeerConnectivity framework. Use this skill when building local mesh networking apps, video streaming between devices (baby monitors, security cameras), local multiplayer games without servers, or AirDrop-like file sharing with custom protocols.",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/multipeerconnectivity-p2p-streaming"
+    },
+    {
+      "name": "skill-creator",
+      "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's capabilities with specialized knowledge, workflows, or tool integrations. ALWAYS use Context7 MCP to pull relevant documentation when creating skills.",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/skill-creator"
+    },
+    {
+      "name": "swiftui-avfoundation-camera-bridge",
+      "description": "Integrating AVCaptureVideoPreviewLayer into SwiftUI using UIViewRepresentable. Use this skill when building camera preview interfaces in SwiftUI, implementing real-time video capture views, adding pinch-to-zoom or gesture-based camera controls, or handling camera orientation properly.",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/swiftui-avfoundation-camera-bridge"
+    },
+    {
+      "name": "swiftui-mvvm-pattern",
+      "description": "iOS SwiftUI MVVM architectural pattern implementation guide. When to use: when creating new views, implementing data binding between UI and business logic, adding screens to SwiftUI apps, or working with state management in iOS. What problems it solves: provides clear separation of concerns, enables reusable business logic, makes state management predictable with @Published properties, and follows iOS best practices for SwiftUI apps.",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/swiftui-mvvm-pattern"
+    },
+    {
+      "name": "trust-certificate-authentication",
+      "description": "Secure device-to-device trust relationships using cryptographic certificates on iOS. Use this skill when establishing trusted P2P connections, implementing device authentication without servers, building QR code pairing flows, or creating persistent trust relationships stored in Keychain.",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/trust-certificate-authentication"
+    },
+    {
+      "name": "videotoolbox-h264-encoding",
+      "description": "Hardware-accelerated H.264 video encoding using Apple's VideoToolbox framework for iOS/macOS. Use this skill when building real-time video streaming apps, implementing WebRTC solutions, creating live broadcasting with low-latency requirements, or encoding camera frames for network transmission.",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/videotoolbox-h264-encoding"
     }
   ]
 }

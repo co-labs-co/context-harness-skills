@@ -1,5 +1,7 @@
 ---
 name: ios-permissions-handling
+version: 0.1.0
+author: cmtzco
 description: iOS app permissions request and management guide. When to use: when adding camera access, microphone usage, speech recognition, photo library access, or any iOS system resource requiring user authorization. What problems it solves: prevents app crashes due to missing permissions, ensures App Store approval by including proper usage descriptions, handles permission request flows properly, and manages permission denial states gracefully.
 ---
 

@@ -1,5 +1,7 @@
 ---
 name: swiftui-mvvm-pattern
+version: 0.1.0
+author: cmtzco
 description: iOS SwiftUI MVVM architectural pattern implementation guide. When to use: when creating new views, implementing data binding between UI and business logic, adding screens to SwiftUI apps, or working with state management in iOS. What problems it solves: provides clear separation of concerns, enables reusable business logic, makes state management predictable with @Published properties, and follows iOS best practices for SwiftUI apps.
 ---
 

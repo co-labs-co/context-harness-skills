@@ -1,5 +1,7 @@
 ---
 name: metrickit-diagnostics
+version: 0.1.0
+author: cmtzco
 description: Native crash reporting, hang diagnostics, and performance metrics using Apple's MetricKit framework without third-party dependencies. Use this skill when implementing MXMetricManagerSubscriber, creating custom signpost categories, integrating OSLog with MetricKit, or processing diagnostic and metric payloads.
 ---
 

@@ -1,5 +1,7 @@
 ---
 name: swiftui-avfoundation-camera-bridge
+version: 0.1.0
+author: cmtzco
 description: Integrating AVCaptureVideoPreviewLayer into SwiftUI using UIViewRepresentable. Use this skill when building camera preview interfaces in SwiftUI, implementing real-time video capture views, adding pinch-to-zoom or gesture-based camera controls, or handling camera orientation properly.
 ---
 

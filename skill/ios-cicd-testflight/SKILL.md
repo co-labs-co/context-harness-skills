@@ -1,5 +1,7 @@
 ---
 name: ios-cicd-testflight
+version: 0.1.0
+author: cmtzco
 description: Automate iOS builds, versioning, and TestFlight deployment using GitHub Actions with semantic-release. Use this skill when setting up automated TestFlight deployments, implementing semantic versioning with conventional commits, configuring Apple code signing in CI/CD, or automating changelog generation.
 ---
 
@@ -103,6 +105,8 @@ BUILD_NUMBER=$(date +%Y%m%d%H%M)
 **.github/workflows/testflight.yml:**
 ```yaml
 name: TestFlight
+version: 0.1.0
+author: cmtzco
 
 on:
   push:

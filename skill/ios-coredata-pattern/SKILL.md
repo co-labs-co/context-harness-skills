@@ -1,5 +1,7 @@
 ---
 name: ios-coredata-pattern
+version: 0.1.0
+author: cmtzco
 description: iOS Core Data persistence and data modeling guide. When to use: when implementing data storage in iOS apps, creating new Core Data entities, setting up persistent storage, working with SQLite databases, or managing data relationships. What problems it solves: provides robust data persistence with automatic schema migrations, manages complex object relationships, enables efficient querying and filtering, and handles background threading for data operations.
 ---
 

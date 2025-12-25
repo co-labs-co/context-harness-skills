@@ -1,5 +1,7 @@
 ---
 name: skill-creator
+version: 0.1.0
+author: cmtzco
 description: Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's capabilities with specialized knowledge, workflows, or tool integrations. ALWAYS use Context7 MCP to pull relevant documentation when creating skills.
 license: Based on Anthropic's skill-creator (MIT) - see LICENSE.txt
 ---
