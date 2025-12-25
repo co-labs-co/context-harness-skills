@@ -112,6 +112,14 @@
       "author": "cmtzco",
       "tags": [],
       "path": "skill/ios-speech-recognition"
+    },
+    {
+      "name": "ios-vision-ocr",
+      "description": "iOS Vision Framework OCR for text recognition from images. When to use: when extracting text from images, implementing document scanning, building photo analysis features, working with...",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/ios-vision-ocr"
     }
   ]
 }
