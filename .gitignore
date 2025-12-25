@@ -4,3 +4,4 @@ node_modules/
 .context-harness/
 .opencode/
 opencode.json
+*.skill
