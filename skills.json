@@ -82,6 +82,14 @@
       "path": "skill/multipeerconnectivity-p2p-streaming"
     },
     {
+      "name": "openscad-3d-modeling",
+      "description": "OpenSCAD-based 3D modeling for programmatic generation of solid CAD models suitable for 3D printing. Use when generating mechanical parts, parametric designs, functional prototypes, geometric shapes, or any 3D printable models. Handles Constructive Solid Geometry (CSG) operations, primitive shapes (cube, sphere, cylinder, polyhedron), transformations (translate, rotate, scale), and export to STL/3MF formats. Ideal for AI-driven model generation where scripts are created and rendered headless.",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/openscad-3d-modeling"
+    },
+    {
       "name": "skill-creator",
       "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's capabilities with specialized knowledge, workflows, or tool integrations. ALWAYS use Context7 MCP to pull relevant documentation when creating skills.",
       "version": "0.1.0",
