@@ -1,3 +1,10 @@
+# [1.7.0](https://github.com/co-labs-co/context-harness-skills/compare/v1.6.2...v1.7.0) (2025-12-25)
+
+
+### Features
+
+* **skill:** add openscad-3d-modeling skill ([abffa1b](https://github.com/co-labs-co/context-harness-skills/commit/abffa1b96051a07527cf409f1595faaad5c6de63))
+
 ## [1.6.2](https://github.com/co-labs-co/context-harness-skills/compare/v1.6.1...v1.6.2) (2025-12-25)
 
 
