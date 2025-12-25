@@ -1,3 +1,10 @@
+# [1.4.0](https://github.com/co-labs-co/context-harness-skills/compare/v1.3.0...v1.4.0) (2025-12-25)
+
+
+### Features
+
+* **skill:** add ios-coredata-pattern ([c5325c0](https://github.com/co-labs-co/context-harness-skills/commit/c5325c07018bad4bf4fab6e4dc03af8425e51cd3))
+
 # [1.3.0](https://github.com/co-labs-co/context-harness-skills/compare/v1.2.0...v1.3.0) (2025-12-25)
 
 
