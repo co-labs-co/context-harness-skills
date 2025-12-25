@@ -82,6 +82,14 @@
       "path": "skill/ios26-liquid-glass-design"
     },
     {
+      "name": "ios-permissions-handling",
+      "description": "iOS app permissions request and management guide. When to use: when adding camera access, microphone usage, speech recognition, photo library access, or any iOS system resource requiring user...",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/ios-permissions-handling"
+    },
+    {
       "name": "swiftui-mvvm-pattern",
       "description": "iOS SwiftUI MVVM architectural pattern implementation guide. When to use: when creating new views, implementing data binding between UI and business logic, adding screens to SwiftUI apps, or...",
       "version": "0.1.0",
