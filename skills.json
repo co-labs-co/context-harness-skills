@@ -136,6 +136,14 @@
       "author": "cmtzco",
       "tags": [],
       "path": "skill/videotoolbox-h264-encoding"
+    },
+    {
+      "name": "obsidian-markdown",
+      "description": "Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions...",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/obsidian-markdown"
     }
   ]
 }
