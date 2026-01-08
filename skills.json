@@ -66,6 +66,14 @@
       "path": "skill/ios26-liquid-glass-design"
     },
     {
+      "name": "json-canvas",
+      "description": "Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps, flowcharts, or when the user mentions Canvas files in Obsidian.",
+      "version": "0.1.0",
+      "author": "unknown",
+      "tags": [],
+      "path": "skill/json-canvas"
+    },
+    {
       "name": "metrickit-diagnostics",
       "description": "Native crash reporting, hang diagnostics, and performance metrics using Apple's MetricKit framework without third-party dependencies. Use this skill when implementing MXMetricManagerSubscriber, creating custom signpost categories, integrating OSLog with MetricKit, or processing diagnostic and metric payloads.",
       "version": "0.1.0",
@@ -144,14 +152,6 @@
       "author": "cmtzco",
       "tags": [],
       "path": "skill/videotoolbox-h264-encoding"
-    },
-    {
-      "name": "json-canvas",
-      "description": "Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps, flowcharts, or when the user...",
-      "version": "0.1.0",
-      "author": "cmtzco",
-      "tags": [],
-      "path": "skill/json-canvas"
     }
   ]
 }
