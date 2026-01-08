@@ -90,6 +90,14 @@
       "path": "skill/obsidian-bases"
     },
     {
+      "name": "obsidian-markdown",
+      "description": "Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions wikilinks, callouts, frontmatter, tags, embeds, or Obsidian notes.",
+      "version": "0.1.0",
+      "author": "unknown",
+      "tags": [],
+      "path": "skill/obsidian-markdown"
+    },
+    {
       "name": "openscad-3d-modeling",
       "description": "OpenSCAD-based 3D modeling for programmatic generation of solid CAD models suitable for 3D printing. Use when generating mechanical parts, parametric designs, functional prototypes, geometric shapes, or any 3D printable models. Handles Constructive Solid Geometry (CSG) operations, primitive shapes (cube, sphere, cylinder, polyhedron), transformations (translate, rotate, scale), and export to STL/3MF formats. Ideal for AI-driven model generation where scripts are created and rendered headless.",
       "version": "0.1.0",
@@ -136,14 +144,6 @@
       "author": "cmtzco",
       "tags": [],
       "path": "skill/videotoolbox-h264-encoding"
-    },
-    {
-      "name": "obsidian-markdown",
-      "description": "Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions...",
-      "version": "0.1.0",
-      "author": "cmtzco",
-      "tags": [],
-      "path": "skill/obsidian-markdown"
     }
   ]
 }
