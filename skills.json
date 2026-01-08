@@ -128,6 +128,14 @@
       "author": "cmtzco",
       "tags": [],
       "path": "skill/videotoolbox-h264-encoding"
+    },
+    {
+      "name": "json-canvas",
+      "description": "Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps, flowcharts, or when the user...",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/json-canvas"
     }
   ]
 }
