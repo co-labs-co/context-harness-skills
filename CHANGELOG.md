@@ -1,3 +1,17 @@
+# [1.8.0](https://github.com/co-labs-co/context-harness-skills/compare/v1.7.0...v1.8.0) (2026-01-09)
+
+
+### Bug Fixes
+
+* remove redundant semantic-release from skill-release workflow ([#30](https://github.com/co-labs-co/context-harness-skills/issues/30)) ([570b8f3](https://github.com/co-labs-co/context-harness-skills/commit/570b8f3f2af0a543e790950c1026d3a04b4b1dcb)), closes [#29](https://github.com/co-labs-co/context-harness-skills/issues/29)
+
+
+### Features
+
+* **skill:** add json-canvas ([#26](https://github.com/co-labs-co/context-harness-skills/issues/26)) ([2e64e74](https://github.com/co-labs-co/context-harness-skills/commit/2e64e74264254b52f1cb12701b1fa45a6f1fd75b))
+* **skill:** add obsidian-bases ([#27](https://github.com/co-labs-co/context-harness-skills/issues/27)) ([de0b82f](https://github.com/co-labs-co/context-harness-skills/commit/de0b82f71f2502f5ae5ddfb36ddbda4465360c87))
+* **skill:** add obsidian-markdown ([#28](https://github.com/co-labs-co/context-harness-skills/issues/28)) ([03eb409](https://github.com/co-labs-co/context-harness-skills/commit/03eb409c806ff6b31127fe91ac5d4ac76d46b5ff))
+
 # [1.7.0](https://github.com/co-labs-co/context-harness-skills/compare/v1.6.2...v1.7.0) (2025-12-25)
 
 
