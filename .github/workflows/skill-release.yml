@@ -1,4 +1,4 @@
-name: Auto-Update Skills and Release
+name: Auto-Update Skills JSON
 
 on:
   pull_request:
@@ -11,8 +11,8 @@ permissions:
   contents: write
 
 jobs:
-  release:
-    name: Create Release for Merged Skills
+  update-skills-json:
+    name: Update skills.json on Merged Skills
     runs-on: ubuntu-latest
     if: github.event.pull_request.merged == true
     steps:
@@ -21,36 +21,24 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-          cache: 'npm'
-
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.x'
-
-      - name: Install dependencies
-        run: npm ci
 
       - name: Generate skills.json
         run: |
           echo "Updating skills.json..."
           python3 scripts/generate_skills_json.py
 
-      - name: Commit skills.json
+      - name: Commit and push skills.json
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add skills.json
           git diff --staged --quiet || git commit -m "chore: update skills.json [skip ci]"
-
-      - name: Push changes
-        run: git push
-
-      - name: Run semantic-release
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npx semantic-release
+          git push
+      
+      # Note: Semantic release is handled by the separate release.yml workflow
+      # which triggers on push to main. Running semantic-release here would fail
+      # because it detects the pull_request event context and skips publishing.
