@@ -7,7 +7,7 @@
     "url": "https://github.com/co-labs-co/context-harness-skills.git"
   },
   "license": "MIT",
-  "private": true,
+  "private": false,
   "scripts": {
     "release": "semantic-release",
     "generate-skills": "python3 scripts/generate_skills_json.py"

@@ -5,3 +5,14 @@ node_modules/
 .opencode/
 opencode.json
 *.skill
+
+# Security - never commit secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets/
+*.secret
