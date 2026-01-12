@@ -77,6 +77,15 @@ context-harness-skills/
 └── README.md
 ```
 
+## Contributing
+
+We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) for how to contribute skills.
+
+### Quick Start
+
+1. Create a skill locally in `.opencode/skill/<your-skill>/`
+2. Run `context-harness skill extract <your-skill>` to submit
+
 ## License
 
-Skills in this repository are available for use with ContextHarness.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
