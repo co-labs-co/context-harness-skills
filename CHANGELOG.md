@@ -1,3 +1,10 @@
+# [1.9.0](https://github.com/co-labs-co/context-harness-skills/compare/v1.8.0...v1.9.0) (2026-01-12)
+
+
+### Features
+
+* prepare repository for public release ([#32](https://github.com/co-labs-co/context-harness-skills/issues/32)) ([0998726](https://github.com/co-labs-co/context-harness-skills/commit/099872646c6b06b7dfbae5c7368ce9ac6da1a75a)), closes [#31](https://github.com/co-labs-co/context-harness-skills/issues/31)
+
 # [1.8.0](https://github.com/co-labs-co/context-harness-skills/compare/v1.7.0...v1.8.0) (2026-01-09)
 
 
