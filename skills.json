@@ -152,6 +152,14 @@
       "author": "cmtzco",
       "tags": [],
       "path": "skill/videotoolbox-h264-encoding"
+    },
+    {
+      "name": "bump-release-action",
+      "description": "Bump the sre.actions.release version tag in sre.test-application's release workflow. Use when (1) a new version of sre.actions.release has been published, (2) user says \"bump the action\", \"update...",
+      "version": "0.1.0",
+      "author": "cmtzco",
+      "tags": [],
+      "path": "skill/bump-release-action"
     }
   ]
 }
